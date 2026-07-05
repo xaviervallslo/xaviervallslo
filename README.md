@@ -5,11 +5,16 @@
 <p align="center"> <a href="https://www.linkedin.com/in/xaviervallslopez" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="30"></a>  <p/>
 
 ## Sobre mí
-Analista de datos con background técnico y más de 8 años de experiencia en entornos corporativos. Especializado en extracción, transformación y visualización de datos para ayudar en la toma de decisiones mediante análisis y reporting.
+Analista de datos con background técnico y más de 8 años de experiencia en entornos corporativos. Especializado en construir pipelines completos: desde la ingesta y extracción de datos hasta su transformación, orquestación y visualización para la toma de decisiones.
 
-- SQL Server y MySQL para explotación y análisis de datos
-- Dashboards e indicadores en Power BI (DAX, Power Query)
-- Automatización de pipelines y procesos con Python y PowerShell
+* Procesamiento a escala: PySpark para limpieza y transformación de datasets de millones de filas
+* Arquitectura de datos: diseño de data lakes en capas (Bronze/Silver/Gold) sobre Parquet
+* Orquestación: Apache Airflow para pipelines automatizados con reintentos y logging
+* Cloud: GCP (Cloud Storage, BigQuery) para almacenamiento y consultas a escala
+* Bases de datos: SQL Server y MySQL para explotación y análisis de datos
+* Visualización: Power BI (DAX, Power Query) para dashboards e indicadores
+* Automatización: Python y PowerShell para procesos y pipelines automatizados
+
 
 ## Tecnologías y herramientas
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
