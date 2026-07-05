@@ -9,7 +9,7 @@ Analista de datos con background técnico y más de 8 años de experiencia en en
 
 * Procesamiento a escala: PySpark para limpieza y transformación de datasets de millones de filas
 * Arquitectura de datos: diseño de data lakes en capas (Bronze/Silver/Gold) sobre Parquet
-* Orquestación: Apache Airflow para pipelines automatizados con reintentos y logging
+* Orquestación: Apache Airflow para pipelines automatizados
 * Cloud: GCP (Cloud Storage, BigQuery) para almacenamiento y consultas a escala
 * Bases de datos: SQL Server y MySQL para explotación y análisis de datos
 * Visualización: Power BI (DAX, Power Query) para dashboards e indicadores
