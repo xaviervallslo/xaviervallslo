@@ -12,9 +12,6 @@ Analista de datos con background técnico y más de 8 años de experiencia en en
 - Automatización de pipelines y procesos con Python y PowerShell
 
 ## Tecnologías y herramientas
-
-## Tecnologías y herramientas
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
