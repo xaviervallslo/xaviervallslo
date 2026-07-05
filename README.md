@@ -20,7 +20,6 @@ Analista de datos con background técnico y más de 8 años de experiencia en en
 ![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-0A66C2?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![ETL](https://img.shields.io/badge/ETL-4CAF50?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-4CAF50?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
 
