@@ -5,7 +5,7 @@
 <p align="center"> <a href="https://www.linkedin.com/in/xaviervallslopez" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="30"></a>  <p/>
 
 ## Sobre mí
-Analista de datos con background técnico y más de 8 años de experiencia en entornos corporativos. Especializado en construir pipelines completos: desde la ingesta y extracción de datos hasta su transformación, orquestación y visualización para la toma de decisiones.
+Analista de datos con background técnico y más de 10 años de experiencia en entornos corporativos. Especializado en construir pipelines completos: desde la ingesta y extracción de datos hasta su transformación, orquestación y visualización para la toma de decisiones.
 
 * Procesamiento a escala: PySpark para limpieza y transformación de datasets de millones de filas
 * Arquitectura de datos: diseño de data lakes en capas (Bronze/Silver/Gold) sobre Parquet
