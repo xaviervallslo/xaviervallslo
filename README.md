@@ -42,6 +42,9 @@ Extracción automatizada de NAV de fondos Fidelity via API · Python · Pandas �
 **[Insurance Solvency & Profitability Tracker](https://github.com/xaviervallslo/InsuranceSolvencyProfitabilityTracker)**  
 Monitorización del Ratio de Solvencia (SCR) y Combined Ratio de aseguradoras europeas · Pipeline de datos EIOPA · Power BI
 
+**[Oist Ecommerce Performance](https://github.com/xaviervallslo/OlistEcommercePerformance)**
+Análisis end-to-end del e-commerce Olist (Brasil, 99.000 pedidos) con recomendaciones de negocion · SQL Server · Python · Power BI · Pandas
+
 
 **[HMDA Mortgage Analysis](https://github.com/xaviervallslo/HMDAMortgageAnalysis)**  
 Procesamiento BigData de 12 millones de solicitudes de hipotecas en EEUU · PySpark · BigQuery · Looker Studio
